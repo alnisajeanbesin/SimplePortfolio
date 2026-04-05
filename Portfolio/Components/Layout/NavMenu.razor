@@ -1,0 +1,41 @@
+﻿@namespace Portfolio.Components.Layout
+@using Microsoft.AspNetCore.Components.Routing
+
+<div class="top-row ps-3 navbar navbar-dark">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="">🌸 Alnisa Jean 🌸</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target=".nav-scrollable">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+    </div>
+</div>
+
+<div class="nav-scrollable">
+    <nav class="nav flex-column">
+        <div class="nav-item px-3">
+            <NavLink class="nav-link" href="/" Match="NavLinkMatch.All">
+                <span class="bi bi-house-door-fill-nav-menu"></span> Home
+            </NavLink>
+        </div>
+        <div class="nav-item px-3">
+            <NavLink class="nav-link" href="/about">
+                <span class="bi bi-person-fill-nav-menu"></span> About Me
+            </NavLink>
+        </div>
+        <div class="nav-item px-3">
+            <NavLink class="nav-link" href="/education">
+                <span class="bi bi-book-fill-nav-menu"></span> Education
+            </NavLink>
+        </div>
+        <div class="nav-item px-3">
+            <NavLink class="nav-link" href="/projects">
+                <span class="bi bi-code-square-fill-nav-menu"></span> Projects
+            </NavLink>
+        </div>
+        <div class="nav-item px-3">
+            <NavLink class="nav-link" href="/contact">
+                <span class="bi bi-envelope-fill-nav-menu"></span> Contact
+            </NavLink>
+        </div>
+    </nav>
+</div>
